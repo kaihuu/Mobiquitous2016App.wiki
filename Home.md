@@ -1,0 +1,7 @@
+CHORALEデモ簡易版（branchはmasterではなく，For_CHORALE_demo）使い方説明
+
+1. 起動するとSelectWindowが表示される．
+![](https://ynuoffice365-my.sharepoint.com/personal/uemura-toshiaki-xh_ynu_jp/_layouts/15/guestaccess.aspx?docid=1b957821671be4e3db0d4fdba1ef3f229&authkey=AWk4KwI4eqVH0k28GcIOVlA)
+1. Directionでhomewardを仮に選択すると，SemanticLinkのComboboxにhomewardでのSemanticLinkの候補が表示される．
+
+1. SemanticLinkを選択してViewを
